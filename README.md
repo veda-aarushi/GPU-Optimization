@@ -1,7 +1,10 @@
 # CUDA Convolution Pipeline — Tiled + Streams (Portfolio Project)
 
 Accelerated 2D image convolution on NVIDIA GPUs using CUDA. The project shows:
-1) CPU baseline; 2) naive CUDA; 3) tiled shared memory + constant memory; 4) end-to-end pipeline with pinned memory + CUDA streams.
+1) CPU baseline;
+2) naive CUDA;
+3) tiled shared memory + constant memory;
+4) end-to-end pipeline with pinned memory + CUDA streams.
 
 ## Results (sample)
 - 1080p speedup (tiled vs CPU): ~147×; 4K: ~113×.
